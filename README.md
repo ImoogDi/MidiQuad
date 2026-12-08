@@ -161,7 +161,7 @@ All parts are common available and DIY-friendly designed.
     Arduino Nano Every (20MHz)
 
 - Electrical features:    
-    1.3inch OLED display.
+    1.3inch OLED display.  
     Rotary encoder with push-button.  
     8 TS-jacks for CV-Outputs (0...8Volt).  
     8 TS-jacks for Gate-Outputs (0/5Volt).  
@@ -267,36 +267,36 @@ There are twenty 3.5mm jacks available with following functions.
                 <th>Comment</th>
             </tr>
             <tr>
-                <td>LFO1/LFO2</td>
+                <td>LFO1<br>LFO2</td>
                 <td>LFO's<br>Freq-range: 0.1 ... 200Hz.</td>
-                <td>LFO1 selectable only for Gate5.<br>
-                    LFO2 selectable only for Gate6.
+                <td>LFO1 only for Gate5.<br>
+                    LFO2 only for Gate6.
                 </td>
             </tr>
             <tr>
-                <td>LFG1/LFG2</td>
+                <td>LFG1<br>LFG2</td>
                 <td>gated LFO's<br>Freq-range: 0.1 ... 200Hz.<br>
                     LFG1 starts/stopps with Gate1.<br>
                     LFG2 starts/stopps with Gate2.
                 </td>
-                <td>LFG1 selectable only for Gate5.<br>
-                    LFG2 selectable only for Gate6.
+                <td>LFG1 only for Gate5.<br>
+                    LFG2 only for Gate6.
                 </td>
             </tr>
             <tr>
                 <td>OR</td>
                 <td>Logic OR</td>
-                <td>assignable to Gate1...Gate4.</td>
+                <td>assignable to Gate1...4.</td>
             </tr>
             <tr>
                 <td>XOR</td>
                 <td>Logic XOR</td>
-                <td>assignable to Gate1...Gate4.</td>
+                <td>assignable to Gate1...4.</td>
             </tr>
             <tr>
                 <td>AND</td>
                 <td>Logic AND</td>
-                <td>assignable to Gate1...Gate4.</td>
+                <td>assignable to Gate1...4.</td>
             </tr>
             <tr>
                 <td>---</td>
