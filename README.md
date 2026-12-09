@@ -344,7 +344,7 @@ There are twenty 3.5mm jacks available with following functions.
 * [Two Wire serial EEPROM](https://github.com/stefangs/arduino-library-at24cxxx)
 * [encoder](http://www.pjrc.com/teensy/td_libs_Encoder.html)
 * [Adafruit SH110X display-driver](https://github.com/adafruit/Adafruit_SH110X/actions)
-* [midi conversion table](https://musicinformationretrieval.com/midi_conversion_table.html)
+* [midi conversion table](https://musicinformationretrieval.com/content/2_music_representations/midi_conversion_table.html)
 
 ## License<a name="license"></a>
 > Hardware:cc by-sa 4.0  ([details](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en))  
