@@ -2,7 +2,7 @@
 Arduino Nano Every based Midi to CV converter for eurorack-modular synths.  
 There are 8 CV- and 8 Gate-Outputs available.  
 CV1...CV4 and Gate1...Gate4 are used for pitch- and gate-control.  
-CV5...CV8 and Gate5...Gate8 are assignable to differend Midi-CC and LFO-types.  
+CV5...CV8 and Gate5...Gate8 are assignable to different Midi-CC and LFO-types.  
 Midi-Clock and Midi-Reset are available on 'Clock'- and 'Reset'-jacks.
 
 **Table of Contents**
@@ -62,12 +62,12 @@ This selection is still available after power on.
 <tr>
     <td>Duo</td>
     <td>Dual-Mode, the odd (CV1,CV3) and even (CV2,CV4)<br>
-        outputs works separately with differend pitches.
+        outputs works separately with different pitches.
     </td>
     <td>The odd CV1/CV3 with one voltage and<br>
         the even CV2/CV4 with second voltage.<br>
         The Gates are assigned to odd-/even-CV's.<br>
-        Differend Midi-Channels are selectable for any CV1...CV4-Output.
+        Different Midi-Channels are selectable for any CV1...CV4-Output.
     </td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@ This selection is still available after power on.
     <td>Poly-Mode for CV1...CV3 and separate CV4.<br>
         pitch-assignment starts with CV1 (first).
     </td>
-    <td>CV1...CV3 pitch dependant voltage.<br>
+    <td>CV1...CV3 pitch dependent voltage.<br>
         CV4 diffent pitch from different midi-channel.<br>
         Gates1...3 assigned to CV1...CV3. Gate4 attached to CV4.<br>
         One selectable Midi-Channel for CV1...CV3 and<br>
@@ -87,7 +87,7 @@ This selection is still available after power on.
     <td>Poly-Mode for CV1...CV4<br>
         pitch-assignment starts with CV1 (first).
     </td>
-    <td>CV1...CV4 pitch dependant voltage.<br>
+    <td>CV1...CV4 pitch dependent voltage.<br>
         Gates1...4 assigned to CV1...CV4.<br>
         One selectable Midi-Channel for CV1...CV4.
     </td>
@@ -99,7 +99,7 @@ This selection is still available after power on.
         pitch-assignment is until CV4 and restarts with CV1<br>
         (round-robbin).
     </td>
-    <td>CV1...CV4 pitch dependant voltage.<br>
+    <td>CV1...CV4 pitch dependent voltage.<br>
         Gates1...4 assigned to CV1...CV4.<br>
         One selectable Midi-Channel for CV1...CV4.
     </td>
@@ -109,7 +109,7 @@ This selection is still available after power on.
     <td>Poly-Mode for CV1...CV4<br>
         pitch-assignment depends on channel-assignment.
     </td>
-    <td>CV1...CV4 pitch dependant voltage.<br>
+    <td>CV1...CV4 pitch dependent voltage.<br>
         Gates1...4 assigned to CV1...CV4.<br>
         Any selectable Midi-Channel for CV1...CV4.
     </td>
@@ -141,6 +141,8 @@ All parts are common available and DIY-friendly designed.
 - Menu example: Midi Configuration  
 ![Menu example PD](./doc/pictures/menu/MidiQuad_midicfg.png) 
 
+details see: [Menuhandling](./doc/menuhandling.md) 
+
 
 ## Technical data<a name="technical-data"></a>
 
@@ -167,7 +169,7 @@ All parts are common available and DIY-friendly designed.
     8 TS-jacks for Gate-Outputs (0/5Volt).  
     1 TS-jack for Midi 'Clock' (1/4, 1/8, 1/16, 1/32, 1/4T, 1/8T, 1/16T, 1/32T).  
     1 TS-jack for Midi 'Reset' (0/5Volt).  
-    1 TRS-jack for MIDI-In  signal, Midi cable-TypeA/B independant.  
+    1 TRS-jack for MIDI-In  signal, Midi cable-TypeA/B independent.  
     1 TRS-jack for MIDI-Out/Thru signal, Midi cable-TypeA/B selectable.  
     8 green LED's, showing active Gate-signal.  
     1 green/red LED, shows active Midi-Clock. Green flashing=running, red=stopped.  
@@ -187,7 +189,7 @@ There are twenty 3.5mm jacks available with following functions.
         </td>
         <td>Midi-Pitch Voltge in Volt/Octave.<br>
             CV1-Output can drive the Eurorack-bus (jumper selected).<br>
-            The assignment is 'Run-Mode' dependant.
+            The assignment is 'Run-Mode' dependent.
         </td>
     </tr>
     <tr>
@@ -197,7 +199,7 @@ There are twenty 3.5mm jacks available with following functions.
         </td>
         <td>Gate Outputs (0/5Volt).<br>
             Gate1-Output can drive the Eurorack-bus (jumper selected).<br>
-            The assignment is 'Run-Mode' dependant.
+            The assignment is 'Run-Mode' dependent.
         </td>
     </tr>
     <tr>
@@ -326,14 +328,14 @@ There are twenty 3.5mm jacks available with following functions.
     <tr>
         <td>MIDI-IN TRS-jack</td>
         <td>Midi message RX-Input.</td>
-        <td>This input is independant of cable-type (A/B).</td>
+        <td>This input is independent of cable-type A/B.</td>
     </tr>
     <tr>
         <td>MIDI-OUT TRS-jack</td>
         <td>Midi message TX-Output.<br>
             (currently jumpered as MIDI-THRU output).
         </td>
-        <td>The output cable-type (A/B) an be selected on menu.</td>
+        <td>The output cable-type A/B can be selected on menu.</td>
     </tr>
     </table>
 
