@@ -234,7 +234,7 @@ Preconditions:
 
 The adjustment-state is only available after module power up, if the push-encoder is hold for at least 2 seconds.
 
-- Adjustment-Steps have to be down for all CV-Out's (range:1 - 8) and voltages (0, 2, 4, 6, 8).  
+- Adjustment-Steps have to be done for all CV-Out's (range:1 - 8) and voltages (0, 2, 4, 6, 8).  
 - Put the patchcable to the CV-Out(x) to be measured, run the steps 1-5 and turn the rotary-encoder +/- to get the best matched values.  
 
 ![Adjustment-steps](./pictures/menu/MQ_menu_adjustment.png) 
