@@ -63,13 +63,13 @@ Following Midi-CC messages are assignable
         </tr>
         <tr>
             <td>CC1</td>
-            <td>CC1 modulation-message</td>
+            <td>CC1 Mod-Wheel message</td>
             <td>100%</td>
             <td>0...8Volt</td>
         </tr>
         <tr>
             <td>CC1-</td>
-            <td>CC1 modulation-message<br>
+            <td>CC1 Mod-Wheel message<br>
                 (only available at CV7, CV8).
             </td>
             <td>100%</td>
@@ -128,7 +128,7 @@ Following Gate-assignments are possible:
             <tr>
                 <td>LFG1</td>
                 <td>gated LFO<br>Freq-range: 0.1 - 200.0 Hz<br>
-                    LFG1 start/stopp with Gate1.
+                    LFG1 start/stop with Gate1.
                 </td>
                 <th>198.3</th>
                 <td>LFG1 only on Gate5.</td>
@@ -136,7 +136,7 @@ Following Gate-assignments are possible:
             <tr>
                 <td>LFG2</td>
                 <td>gated LFO<br>Freq-range: 0.1 - 200.0 Hz<br>
-                    LFG2 start/stopp with Gate2.
+                    LFG2 start/stop with Gate2.
                 </td>
                 <th>0.2</th>
                 <td>LFG2 only on Gate6.</td>
@@ -221,12 +221,52 @@ Additional the Midi-Clock LED also light up red.
 
 ## Adjustment<a name="adjustment"></a>
 
-TBD
+The adjustment is **required** after new build modul or replacement of active devices like DAC's, MCU or opamps.  
+
+That calibration-data are stored in the MCU USER-EEPROM space and are not erased during flash-data update.  
+So it's only required to adjust that modul **one time** under normal circumstances.  
+
+Preconditions:  
+- ready build 'MidiQuad' modul.  
+- precision voltmeter, range 0 - 8.000 Volt.  
+- patchcable for connection to jacks.  
+- eurorack power-on for at least 30 minutes.  
+
+The adjustment-state is only available after module power up, if the push-encoder is hold for at least 2 seconds.
+
+- Adjustment-Steps have to be down for all CV-Out's (range:1 - 8) and voltages (0, 2, 4, 6, 8).  
+- Put the patchcable to the CV-Out(x) to be measured, run the steps 1-5 and turn the rotary-encoder +/- to get the best matched values.  
+
+![Adjustment-steps](./pictures/menu/MQ_menu_adjustment.png) 
+
+- After adjustment the saved values are available for pitch-voltage correction on midi CV-Out commands.  
+- The pitch-voltages are corrected using linear interpolation between two measured values.  
 
 
 ## Settings<a name="settings"></a>
 
-TBD
+With this menu-part setup of different configuration-parameters are possible.  
+All changes are stored in **RAM only** and not saved persistant.  
+To recall that changed patch-values they have to be stored -> menu-part: SETTINGS: Load/Save.  
+
+#### Midi Configuration 
+![Midi Config](./pictures/menu/MQ_midi_config.png)  
+#### Runmode Configuration 
+![Run-Mode](./pictures/menu/MQ_runmode.png)  
+#### Midi Clocktime Configuration 
+![Clock Time](./pictures/menu/MQ_clocktime.png)  
+#### Load/Save/Delete Patchdata 
+![Load/Save/Delete](./pictures/menu/MQ_LoadSaveDelete.png)  
+#### Panic menu 
+![Panic](./pictures/menu/MQ_panic.png)  
+#### Glide Configuration 
+![Glide](./pictures/menu/MQ_glide.png)  
+#### Patchdata menu 
+![Patchdata](./pictures/menu/MQ_patchdata.png)  
+#### Assign CV Configuration 
+![Assign CV](./pictures/menu/MQ_menu_assign_CV.png)  
+#### Assign Gate Configuration 
+![Assign Gate](./pictures/menu/MQ_menu_assign_Gate.png)  
 
 
 ## License<a name="license"></a>
